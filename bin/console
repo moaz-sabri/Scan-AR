@@ -1,0 +1,7 @@
+#!/usr/bin/env php
+<?php
+// Project commands live in app/Config/commands.php.
+declare(strict_types=1);
+
+require __DIR__ . '/../app/bootstrap.php';
+exit(App\Core\Console::run($argv));

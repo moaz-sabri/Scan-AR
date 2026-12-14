@@ -1,0 +1,52 @@
+{
+  "standard": "2.11.0",
+  "id": "008",
+  "name": "scan-ar",
+  "title": "Scan AR",
+  "type": "full-stack",
+  "tagline": "وجّه الكاميرا إلى صورة فيظهر فوقها محتوى وزر طلب.",
+  "description": "Web AR مفتوح المصدر: الكاميرا تتعرّف على صورة هدف داخل المتصفح فيظهر فوقها مجسم ثلاثي الأبعاد وزر طلب عبر واتساب. صاحب الحساب يرفع هدفه الخاص ويحصل على رابط عام.",
+  "features": [
+    "تتبع صورة بالكاميرا",
+    "مجسم ثلاثي الأبعاد وزر طلب عبر واتساب",
+    "دخول عبر حساب MS وأهداف خاصة برابط عام حسب الخطة",
+    "حدّ لطلبات الجهاز الواحد على الرابط"
+  ],
+  "addons": [
+    "Backend: PHP + Twig + Eloquent + MySQL"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "build": {
+    "root": "public",
+    "js": {
+      "src/js/main.js": "app.js"
+    },
+    "css": {
+      "src/sass/app.scss": "app.css"
+    },
+    "pages": [
+      "/"
+    ],
+    "swBypass": [
+      "/api/",
+      "/s/",
+      "/login",
+      "/logout",
+      "/targets",
+      "/auth/"
+    ]
+  },
+  "permissions": [
+    "camera"
+  ],
+  "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob: data:; media-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+  "docker": {
+    "redis": false
+  },
+  "gitignore": [
+    "/private/"
+  ]
+}
