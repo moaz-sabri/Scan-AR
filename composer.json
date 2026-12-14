@@ -2,7 +2,7 @@
   "name": "foundation/p-008-scan-ar",
   "description": "Scan AR",
   "type": "project",
-  "license": "MIT",
+  "license": "proprietary",
   "require": {
     "ext-mbstring": "*",
     "ext-pdo": "*",
